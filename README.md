@@ -1,17 +1,91 @@
-<h1 align="center">Hi 👋, I'm Sajib</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajibnls&label=Profile%20views&color=0e75b6&style=flat" alt="sajibnls" /> </p>
+# Hi, I'm Sajib 👋
 
-- 🔭 I’m currently working on [my protfolio](https://github.com/Sajibnls/my-protfolio/)
+**Frontend & Mobile Developer · Dhaka, Bangladesh**
 
-<h3 align="left">Connect with us:</h3>
-<p align="left">
+I build fast, clean, privacy-friendly apps for the web and Android.
+
+[![GitHub followers](https://img.shields.io/github/followers/SajibAhmedNls?label=Follow&style=flat&logo=github&color=2563EB)](https://github.com/SajibAhmedNls)
+[![Profile views](https://komarev.com/ghpvc/?username=SajibAhmedNls&label=Profile%20views&color=2563EB&style=flat)](https://github.com/SajibAhmedNls)
+
+</div>
+
+---
+
+## About me
+
+- 💼 Currently working at [**@falahon**](https://github.com/falahon)
+- 🌐 Focused on **React**, **TypeScript** and **Tailwind CSS** on the web, and **Kotlin + Jetpack Compose** on Android
+- 🔒 I like building software that respects users: no ads, no tracking, data stays on the device
+- 📍 Based in Uttara, Dhaka
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SajibAhmedNls/MathChallangeAlarm">⏰ HeyUtho</a></h3>
+      <p>The alarm clock you can't snooze. Solve three math problems in a row to turn it off, so you're actually awake when it stops.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
+      </p>
+      <a href="https://github.com/SajibAhmedNls/MathChallangeAlarm/releases/latest"><b>Download APK →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SajibAhmedNls/PicToPdf">📄 PicToPdf</a></h3>
+      <p>A fast, 100% client-side web app that turns images (JPG, PNG, WebP, BMP) into custom PDFs. Crop, rotate and reorder pages without uploading anything.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+      </p>
+      <a href="https://github.com/SajibAhmedNls/PicToPdf"><b>View project →</b></a>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,python,php,c,cpp&theme=dark" alt="Languages" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Frontend & mobile**
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajibnls&show_icons=true&locale=en&layout=compact" alt="sajibnls" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,androidstudio&theme=dark" alt="Frontend and mobile" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sajibnls&" alt="sajibnls" /></p>
+**Data, ML & tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,pytorch,git,github,githubactions,vscode&theme=dark" alt="Data, ML and tools" />
+</p>
+
+## GitHub stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SajibAhmedNls&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=2563EB&icon_color=2563EB" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=SajibAhmedNls&layout=compact&hide_border=true&theme=transparent&title_color=2563EB" alt="Top languages" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SajibAhmedNls&hide_border=true&theme=transparent&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
+</div>
+
+## Let's connect
+
+<p>
+  <a href="https://github.com/SajibAhmedNls"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <!-- Add your links here, for example:
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOU@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  -->
+</p>
+
+<div align="center">
+  <sub>Thanks for stopping by ✨</sub>
+</div>
