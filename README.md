@@ -15,7 +15,7 @@ I build fast, clean, privacy-friendly apps for the web and Android.
 
 ## About me
 
-- 💼 Currently working at [**@falahon**](https://github.com/falahon)
+- 💼 Currently working at [**@antswave**](https://github.com/antswave)
 - 🌐 Focused on **React**, **TypeScript** and **Tailwind CSS** on the web, and **Kotlin + Jetpack Compose** on Android
 - 🔒 I like building software that respects users: no ads, no tracking, data stays on the device
 - 📍 Based in Uttara, Dhaka
